@@ -1,0 +1,97 @@
+﻿机体,工程编号,部件,物体关键词,混合器属性,主控属性,观察提示,拆解定格总帧,场景工程,工程帧
+XV85,M01,骨盆横架,Hip bridge,01  Hip bridge,Stance,支撑横架将两侧髋关节连在一起。拆解时向下移，露出胸腔下方的圆形转接面。,728,XV85_Formation.blend,555
+XV85,M02,胸腔及环形转子,Pressure hull,02  Pressure hull,Rotor · Signal,青色光芯外有一圈铜色转子。胸甲分开后，转子仍可独立旋转。,728,XV85_Formation.blend,555
+XV85,M03,前胸主装甲,Central breastplate,03  Central breastplate,Service,前甲分离时先让出胸腔，再向下移。前侧装甲包裹着深色圆形徽记。,728,XV85_Formation.blend,555
+XV85,M04,胸前氏族徽记,Sept insignia,04  Sept insignia,Service,黑色凸面徽记外沿带一圈朱红，背后有独立的嵌合面。,728,XV85_Formation.blend,555
+XV85,M05,左胸侧舱,Lateral housing L,05  Lateral housing L,Signal,上缘嵌有三颗青色灯珠，下方保留深色通风格。侧舱移开后能看到胸腔边缘。,728,XV85_Formation.blend,555
+XV85,M06,右胸侧舱,Lateral housing R,06  Lateral housing R,Signal,白色侧舱的竖向灯带和上方灯组相互呼应，底部有收窄的灰色接缝。,728,XV85_Formation.blend,555
+XV85,M07,头部光学组件,Optical block,07  Optical block,Head yaw · Nod · Signal,黑色镜座容纳主镜和副镜。水平转动、俯仰和镜片亮度可以分别控制。,728,XV85_Formation.blend,555
+XV85,M08,头顶红色护壳,Crest shroud,08  Crest shroud,Service,红色上壳横跨光学组件，两翼抱住镜座。拆解时向上滑开，露出内框。,728,XV85_Formation.blend,555
+XV85,M09,左侧接收天线,Vane L,09  Vane L,Head yaw · Nod,左侧细长接收器随头部联动，在顶罩升起后向外分离。,728,XV85_Formation.blend,555
+XV85,M10,右侧接收天线,Vane R,10  Vane R,Head yaw · Nod,右侧接收器与左侧成对，分离后能看见圆形根座和分段外壳。,728,XV85_Formation.blend,555
+XV85,M11,背鳍及连接架,Dorsal keel,11  Dorsal keel,Waist · Tilt,背鳍连接两侧推进舱。后方的环形检修盖、齿状边缘和排口可从背面观察。,728,XV85_Formation.blend,555
+XV85,M12,左侧推进舱,Engine housing L,12  Engine housing L,Service,左舱的上端承托光学传感器，外侧有独立的铜色圆盖和长条凹槽。,728,XV85_Formation.blend,555
+XV85,M13,右侧推进舱,Engine housing R,13  Engine housing R,Service,右舱的长直轮廓对应绿色方案，顶部窄天线与另一侧传感器形成不对称外形。,728,XV85_Formation.blend,555
+XV85,M14,背包右侧天线,Aerial R,14  Aerial R,Service,背包右端的白色接收片向后倾斜，根部伸入推进舱的顶部。,728,XV85_Formation.blend,555
+XV85,M15,背包左侧传感器,Sensor L,15  Sensor L,Signal,背包左端是带小型光学阵列的接收器，与头部的蓝色光点同时亮起。,728,XV85_Formation.blend,555
+XV85,M16,左舱铜色侧盖,Port seal,16  Port seal,Service,铜色半球随着弧面产生连续高光。独立圆盖向外退出，露出背后的深色环带。,728,XV85_Formation.blend,555
+XV85,M17,右舱铜色侧盖,Starboard seal,17  Starboard seal,Service,外盖包住推进舱侧面的圆形接口，后视角可见金属边缘与黑色内圈。,728,XV85_Formation.blend,555
+XV85,M18,左上臂,Humerus L,18  Humerus L,Spread L · Reach L · Sweep L,肩轴可以外展、前抬和水平转动。看手部特写时，留意抬起手掌前肩部的预备动作。,728,XV85_Formation.blend,555
+XV85,M19,右上臂,Humerus R,19  Humerus R,Spread R · Reach R · Sweep R,右臂可独立转动，肩球与深色双环在拆开时保留在各自的连接面。,728,XV85_Formation.blend,555
+XV85,M20,左肩甲,Shoulder shell L,20  Shoulder shell L,Spread L · Reach L · Elbow L,左肩的白色弧面向下展开成分层甲片。抬臂时，壳体会向外上方让位。,728,XV85_Formation.blend,555
+XV85,M21,右肩甲,Shoulder shell R,21  Shoulder shell R,Second fairing · Spread R,较窄的右肩甲随上臂转动。用 Second fairing 可以切换肩部外观。,728,XV85_Formation.blend,555
+XV85,M22,左前臂,Vambrace L,22  Vambrace L,Elbow L,肘端的圆形关节与前臂骨架共轴，腕侧的外壳从狭窄处向外翻展。,728,XV85_Formation.blend,555
+XV85,M23,右前臂,Vambrace R,23  Vambrace R,Elbow R,观察肘部弯曲时，前臂外壳与侧边组件如何一起转动。,728,XV85_Formation.blend,555
+XV85,M24,左手,Fist L,24  Fist L,Wrist L · Palm L,三根手指与对置拇指逐节打开。在 20 秒处的手部镜头里，可以观察指节动作。,728,XV85_Formation.blend,555
+XV85,M25,右手,Fist R,25  Fist R,Wrist R · Palm R,手腕旋转与手掌开合各有一个控制项，两只手能分别调整。,728,XV85_Formation.blend,555
+XV85,M26,左前臂外挂,Outboard shell L,26  Outboard shell L,Arm set · Elbow L,长形外挂与左前臂一起转动。选中前臂再展开拆解，可以观察两者的间距变化。,728,XV85_Formation.blend,555
+XV85,M27,右前臂外挂,Outboard shell R,27  Outboard shell R,Arm set · Elbow R,右前臂外装采用较长的轮廓和深色端面，可单独调节拆解时的外移行程。,728,XV85_Formation.blend,555
+XV85,M28,左大腿骨架,Hip spindle L,28  Hip spindle L,Hip L · Stance,护甲离开后露出深色长骨架、固定片与纵向分段。上端围绕左髋轴摆动。,728,XV85_Formation.blend,555
+XV85,M29,右大腿骨架,Hip spindle R,29  Hip spindle R,Hip R · Stance,骨架把上端球座与膝部相连。支撑压缩时，髋和膝的转角按足底位置联动。,728,XV85_Formation.blend,555
+XV85,M30,左大腿装甲,Leg shells L,30  Leg shells L,Hip L · Service,左侧大腿的红色识别纹沿曲面延伸，白色外甲之间保留交错接缝。,728,XV85_Formation.blend,555
+XV85,M31,右大腿装甲,Leg shells R,31  Leg shells R,Hip R · Service,右腿的阶梯形包覆板从前缘绕向两侧。外壳移开后可见独立成形的内框。,728,XV85_Formation.blend,555
+XV85,M32,左小腿,Shank L,32  Shank L,Knee L · Stance,膝轴位于承力结构上端。支撑压缩时，膝与踝共同补偿身体高度变化。,728,XV85_Formation.blend,555
+XV85,M33,右小腿,Shank R,33  Shank R,Knee R · Stance,右侧膝轴和后置支杆采用单独转轴，弯曲时保持刚性。,728,XV85_Formation.blend,555
+XV85,M34,左踝座,Ankle fork L,34  Ankle fork L,Ankle L · Stance,左踝座将踝球连接到两枚前趾和一枚后跟。微调角为零时自动补偿下沉。,728,XV85_Formation.blend,555
+XV85,M35,右踝座,Ankle fork R,35  Ankle fork R,Ankle R · Stance,右脚以踝座为共同的父级。支撑动作由两段腿和踝部配合完成。,728,XV85_Formation.blend,555
+XV85,M36,左足趾一,L toe 1,36  L toe 1,Ankle L · Service,两枚前趾向外张开。第一枚呈梯形，趾面有一块小扣片。,728,XV85_Formation.blend,555
+XV85,M37,左足趾二,L toe 2,37  L toe 2,Ankle L · Service,第二枚前趾沿不同角度外展。它与第一枚前趾分别保留独立的拆解行程。,728,XV85_Formation.blend,555
+XV85,M38,左后跟,L toe 3,38  L toe 3,Ankle L · Service,短后跟向后伸出，与前趾形成三点支撑。压低机身时，踝座会补偿角度。,728,XV85_Formation.blend,555
+XV85,M39,右足趾一,R toe 1,39  R toe 1,Ankle R · Service,第一枚右前趾位于蹬地姿势的前沿。内框和外壳之间有一圈暗色分界。,728,XV85_Formation.blend,555
+XV85,M40,右足趾二,R toe 2,40  R toe 2,Ankle R · Service,第二枚右前趾以独立的轨迹向下退出，收回时重新对齐踝座。,728,XV85_Formation.blend,555
+XV85,M41,右后跟,R toe 3,41  R toe 3,Ankle R · Service,后跟向背面收窄，沿右踝座向后伸出。拆解时与前趾分开。,728,XV85_Formation.blend,555
+XV85,M42,左小腿护片,Calf L,42  Calf L,Knee L · Service,左侧短护片位于腿部后侧。拆解时先向侧面错开，露出下方关节。,728,XV85_Formation.blend,555
+XV85,M43,右小腿护片,Calf R,43  Calf R,Knee R · Service,右侧短护片与另一侧成对。侧视时可以看到护片和腿部骨架的层差。,728,XV85_Formation.blend,555
+XV85,M44,无人机传感器舱,SHIELD DRONE,44  SHIELD DRONE,Drone X · Drone Y · Drone Z · Tracker,中间的镜组可以独立转动。上下舱随整机悬浮，碟面俯仰和镜头朝向分开调整。,728,XV85_Formation.blend,555
+XV85,M45,无人机上壳,Dish,45  Dish,Pitch · Bank · Heading,弧形上盖由多块甲片拼合，顶面有两道天线安装槽和一组红色识别纹。,728,XV85_Formation.blend,555
+XV85,M46,无人机下舱,Lower dish,46  Lower dish,Scan,浅碟形下舱悬在镜组下方。舱体自转与整架无人机的航向分别控制。,728,XV85_Formation.blend,555
+XV85,M47,无人机左天线,Uplink L,47  Uplink L,Vanes,左天线与右天线同步前后倾转，分解时从碟顶的独立根座抬起。,728,XV85_Formation.blend,555
+XV85,M48,无人机右天线,Uplink R,48  Uplink R,Vanes,右天线保留根部转轴和顶端的分段造型。改变俯仰即可与左侧同步转动。,728,XV85_Formation.blend,555
+XV86,M01,骨盆横架,Hip bridge,01  Hip bridge,Stance,支撑横架将两侧髋关节连在一起。拆解时向下移，露出胸腔下方的圆形转接面。,817,XV85_Vector.blend,68
+XV86,M02,胸腔及环形转子,Pressure hull,02  Pressure hull,Rotor · Signal,青色光芯外有一圈铜色转子。胸甲分开后，转子仍可独立旋转。,817,XV85_Vector.blend,68
+XV86,M03,前胸主装甲,Central breastplate,03  Central breastplate,Service,冷星的中央甲片较窄，前方的分层折面向下延伸，向外翻开后露出胸腔内框。,817,XV85_Vector.blend,68
+XV86,M04,胸前嵌件,Sept insignia,04  Sept insignia,Service,沿前胸中线下移的小型嵌件。侧面可看到红色识别标记。,817,XV85_Vector.blend,68
+XV86,M05,左胸侧舱,Lateral housing L,05  Lateral housing L,Signal,上缘嵌有三颗青色灯珠，下方保留深色通风格。侧舱移开后能看到胸腔边缘。,817,XV85_Vector.blend,68
+XV86,M06,右胸侧舱,Lateral housing R,06  Lateral housing R,Signal,白色侧舱的竖向灯带和上方灯组相互呼应，底部有收窄的灰色接缝。,817,XV85_Vector.blend,68
+XV86,M07,头部光学组件,Optical block,07  Optical block,Head yaw · Nod · Signal,黑色镜座容纳主镜和副镜。水平转动、俯仰和镜片亮度可以分别控制。,817,XV85_Vector.blend,68
+XV86,M08,头顶红色护壳,Crest shroud,08  Crest shroud,Service,中央的红色护壳盖住光学组件上端。两侧细长的天线和护壳分别控制。,817,XV85_Vector.blend,68
+XV86,M09,左侧接收天线,Vane L,09  Vane L,Head yaw · Nod,与较短的执行者天线相比，这组竖直外形让头部更修长。,817,XV85_Vector.blend,68
+XV86,M10,右侧接收天线,Vane R,10  Vane R,Head yaw · Nod,右边的细杆随头部一起转动，展开后可以查看根部的圆形转轴。,817,XV85_Vector.blend,68
+XV86,M11,背鳍及连接架,Dorsal keel,11  Dorsal keel,Waist · Tilt,连接两侧推进舱的横架与中心稳定翼。切到后视角查看背部的构造。,817,XV85_Vector.blend,68
+XV86,M12,左侧推进舱,Engine housing L,12  Engine housing L,Service,推进舱上方支撑后掠翼。外侧金属盖和侧面框架分为两组。,817,XV85_Vector.blend,68
+XV86,M13,右侧推进舱,Engine housing R,13  Engine housing R,Service,上端和后掠翼相接。朝后能看到分层的散热格与尾部轮廓。,817,XV85_Vector.blend,68
+XV86,M14,背包右侧翼组,Aerial R,14  Aerial R,Service,说明书第 4 步的后掠翼，双层翼面从右推进舱的上端展开。,817,XV85_Vector.blend,68
+XV86,M15,背包左侧翼组,Sensor L,15  Sensor L,Service,左侧翼组与右侧成对。改变观察角度，看清根部的圆盖和后缘折线。,817,XV85_Vector.blend,68
+XV86,M16,左舱铜色侧盖,Port seal,16  Port seal,Service,铜色半球随着弧面产生连续高光。独立圆盖向外退出，露出背后的深色环带。,817,XV85_Vector.blend,68
+XV86,M17,右舱铜色侧盖,Starboard seal,17  Starboard seal,Service,外盖包住推进舱侧面的圆形接口，后视角可见金属边缘与黑色内圈。,817,XV85_Vector.blend,68
+XV86,M18,左上臂,Humerus L,18  Humerus L,Spread L · Reach L · Sweep L,肩轴可以外展、前抬和水平转动。看手部特写时，留意抬起手掌前肩部的预备动作。,817,XV85_Vector.blend,68
+XV86,M19,右上臂,Humerus R,19  Humerus R,Spread R · Reach R · Sweep R,右臂可独立转动，肩球与深色双环在拆开时保留在各自的连接面。,817,XV85_Vector.blend,68
+XV86,M20,左肩甲,Shoulder shell L,20  Shoulder shell L,Spread L · Reach L · Elbow L,左肩的白色弧面向下展开成分层甲片。抬臂时，壳体会向外上方让位。,817,XV85_Vector.blend,68
+XV86,M21,右肩甲,Shoulder shell R,21  Shoulder shell R,Second fairing · Spread R,较窄的右肩甲随上臂转动。用 Second fairing 可以切换肩部外观。,817,XV85_Vector.blend,68
+XV86,M22,左前臂,Vambrace L,22  Vambrace L,Elbow L,肘端的圆形关节与前臂骨架共轴，腕侧的外壳从狭窄处向外翻展。,817,XV85_Vector.blend,68
+XV86,M23,右前臂,Vambrace R,23  Vambrace R,Elbow R,观察肘部弯曲时，前臂外壳与侧边组件如何一起转动。,817,XV85_Vector.blend,68
+XV86,M24,左手,Fist L,24  Fist L,Wrist L · Palm L,三根手指与对置拇指逐节打开。在 20 秒处的手部镜头里，可以观察指节动作。,817,XV85_Vector.blend,68
+XV86,M25,右手,Fist R,25  Fist R,Wrist R · Palm R,手腕旋转与手掌开合各有一个控制项，两只手能分别调整。,817,XV85_Vector.blend,68
+XV86,M26,左前臂侧翼,Outboard shell L,26  Outboard shell L,Arm set · Elbow L,这里采用说明书第 6 步的露手轮廓，左前臂外侧保留一片短翼。,817,XV85_Vector.blend,68
+XV86,M27,右前臂外挂,Outboard shell R,27  Outboard shell R,Arm set · Elbow R,红色标线沿着白色护圈转动。片尾有一秒钟的右臂近景，可以逐帧查看。,817,XV85_Vector.blend,68
+XV86,M28,左大腿骨架,Hip spindle L,28  Hip spindle L,Hip L · Stance,护甲离开后露出深色长骨架、固定片与纵向分段。上端围绕左髋轴摆动。,817,XV85_Vector.blend,68
+XV86,M29,右大腿骨架,Hip spindle R,29  Hip spindle R,Hip R · Stance,骨架把上端球座与膝部相连。支撑压缩时，髋和膝的转角按足底位置联动。,817,XV85_Vector.blend,68
+XV86,M30,左大腿装甲,Leg shells L,30  Leg shells L,Hip L · Service,左侧大腿的红色识别纹沿曲面延伸，白色外甲之间保留交错接缝。,817,XV85_Vector.blend,68
+XV86,M31,右大腿装甲,Leg shells R,31  Leg shells R,Hip R · Service,右腿的阶梯形包覆板从前缘绕向两侧。外壳移开后可见独立成形的内框。,817,XV85_Vector.blend,68
+XV86,M32,左小腿,Shank L,32  Shank L,Knee L · Stance,膝轴位于承力结构上端。支撑压缩时，膝与踝共同补偿身体高度变化。,817,XV85_Vector.blend,68
+XV86,M33,右小腿,Shank R,33  Shank R,Knee R · Stance,右侧膝轴和后置支杆采用单独转轴，弯曲时保持刚性。,817,XV85_Vector.blend,68
+XV86,M34,左踝座,Ankle fork L,34  Ankle fork L,Ankle L · Stance,左踝座将踝球连接到两枚前趾和一枚后跟。微调角为零时自动补偿下沉。,817,XV85_Vector.blend,68
+XV86,M35,右踝座,Ankle fork R,35  Ankle fork R,Ankle R · Stance,右脚以踝座为共同的父级。支撑动作由两段腿和踝部配合完成。,817,XV85_Vector.blend,68
+XV86,M36,左足趾一,L toe 1,36  L toe 1,Ankle L · Service,两枚前趾向外张开。第一枚呈梯形，趾面有一块小扣片。,817,XV85_Vector.blend,68
+XV86,M37,左足趾二,L toe 2,37  L toe 2,Ankle L · Service,第二枚前趾沿不同角度外展。它与第一枚前趾分别保留独立的拆解行程。,817,XV85_Vector.blend,68
+XV86,M38,左后跟,L toe 3,38  L toe 3,Ankle L · Service,短后跟向后伸出，与前趾形成三点支撑。压低机身时，踝座会补偿角度。,817,XV85_Vector.blend,68
+XV86,M39,右足趾一,R toe 1,39  R toe 1,Ankle R · Service,第一枚右前趾位于蹬地姿势的前沿。内框和外壳之间有一圈暗色分界。,817,XV85_Vector.blend,68
+XV86,M40,右足趾二,R toe 2,40  R toe 2,Ankle R · Service,第二枚右前趾以独立的轨迹向下退出，收回时重新对齐踝座。,817,XV85_Vector.blend,68
+XV86,M41,右后跟,R toe 3,41  R toe 3,Ankle R · Service,后跟向背面收窄，沿右踝座向后伸出。拆解时与前趾分开。,817,XV85_Vector.blend,68
+XV86,M42,左小腿翼片,Calf L,42  Calf L,Knee L · Service,后掠翼片让小腿在侧面呈现出与背翼相同的倾角，分离后能看到腿部关节。,817,XV85_Vector.blend,68
+XV86,M43,右小腿翼片,Calf R,43  Calf R,Knee R · Service,翼片贴在小腿后方，向后伸出的角度与背翼呼应。,817,XV85_Vector.blend,68
+XV86,M44,无人机传感器舱,SHIELD DRONE,44  SHIELD DRONE,Drone X · Drone Y · Drone Z · Tracker,中间的镜组可以独立转动。上下舱随整机悬浮，碟面俯仰和镜头朝向分开调整。,817,XV85_Vector.blend,68
+XV86,M45,无人机上壳,Dish,45  Dish,Pitch · Bank · Heading,弧形上盖由多块甲片拼合，顶面有两道天线安装槽和一组红色识别纹。,817,XV85_Vector.blend,68
+XV86,M46,无人机下舱,Lower dish,46  Lower dish,Scan,浅碟形下舱悬在镜组下方。舱体自转与整架无人机的航向分别控制。,817,XV85_Vector.blend,68
+XV86,M47,无人机左天线,Uplink L,47  Uplink L,Vanes,左天线与右天线同步前后倾转，分解时从碟顶的独立根座抬起。,817,XV85_Vector.blend,68
+XV86,M48,无人机右天线,Uplink R,48  Uplink R,Vanes,右天线保留根部转轴和顶端的分段造型。改变俯仰即可与左侧同步转动。,817,XV85_Vector.blend,68
